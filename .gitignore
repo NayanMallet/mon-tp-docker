@@ -1,0 +1,14 @@
+# Dépendances
+node_modules/
+
+# Dossiers de build
+dist/
+build/
+
+# Fichiers d'environnement (très important de ne jamais push le .env !)
+.env
+
+# Fichiers IDE et OS
+.idea/
+.vscode/
+.DS_Store
